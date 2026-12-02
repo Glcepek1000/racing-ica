@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOLSTICE GP — night harbour circuit, 3 tracks, 4 cars, 8 rivals</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #07080f; height: 100%;
+    font-family: 'Segoe UI', system-ui, sans-serif; color: #e8ecf4;
+  }
+  #wrap {
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px; padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 96vw); height: auto; display: block;
+    border-radius: 10px; box-shadow: 0 0 0 1px #232a3d, 0 18px 60px rgba(0,0,0,0.6);
+    background: #0b1030;
+  }
+  #help {
+    font-size: 13px; color: #9fb2d8; text-align: center; line-height: 1.5;
+  }
+  #help b { color: #ffd23d; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <b>SOLSTICE GP</b> — Arrow keys / WASD drive &nbsp;•&nbsp; SPACE nitro &nbsp;•&nbsp; P pause &nbsp;•&nbsp; R restart<br>
+    <b>1 / 2 / 3</b> Harbour Night / Canyon Switchbacks / Rain City &nbsp;•&nbsp; <b>C</b> change car &nbsp;•&nbsp; <b>M</b> mute<br>
+    3 laps, 9 racers, slipstream + nitro — brake early, drift the hairpins, mind the rubber-band pack.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
