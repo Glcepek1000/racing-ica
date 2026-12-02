@@ -1,3 +1,4 @@
+**Live Demo:** https://glcepek1000.github.io/racing-ica/game/
 # SOLSTICE GP — night harbour circuit, 3 tracks, 4 cars, 8 rivals, slipstream + nitro
 
 [![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/c/best-racing-game-20261202-2000)
